@@ -9,7 +9,7 @@
 ## 📋 Atividades Recentes
 
 | Tarefa | Responsáveis | Observações |
-|--------|----------------|--------|--------------|
+|--------|----------------|--------------|
 | Revisar documentos de **caso de uso** e **caso de uso expandido** | Rangel, Tallys, Luis, Heitor | Verificar consistência entre os fluxos principais e alternativos |
 | Revisão do **Figma** | Heitor | Ajustar alinhamento visual e cores de acordo com o padrão do grupo |
 | Frontend — **Navbar** | Em decisão | Avaliar se será componente fixo ou dinâmico |
