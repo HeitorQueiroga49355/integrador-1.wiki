@@ -1,1 +1,3 @@
 Welcome to the integrador-1 wiki!
+
+Semana 29/10/2025 a 04/11/2025: https://github.com/HeitorQueiroga49355/integrador-1/wiki/Hist%C3%B3rico-do-projeto
