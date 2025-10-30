@@ -8,14 +8,14 @@
 
 ## 📋 Atividades Recentes
 
-| Tarefa | Responsáveis | Status | Observações |
+| Tarefa | Responsáveis | Observações |
 |--------|----------------|--------|--------------|
-| Revisar documentos de **caso de uso** e **caso de uso expandido** | Rangel, Tallys, Luis, Heitor | 🔄 Em andamento | Verificar consistência entre os fluxos principais e alternativos |
-| Revisão do **Figma** | Heitor | 🔄 Em andamento | Ajustar alinhamento visual e cores de acordo com o padrão do grupo |
-| Frontend — **Navbar** | Em decisão | ⚙️ Em definição | Avaliar se será componente fixo ou dinâmico |
-| Frontend — **Footer** | Em decisão | ⚙️ Em definição | Padrão minimalista ou informativo? |
-| Frontend — **Tela de Login** | Em decisão | ⚙️ Em definição | Aguardando definição do fluxo de autenticação |
-| Criar **Documento de Relacionamento** | Tallys | 🕒 Pendente | Será baseado no diagrama de classes e MER atualizados |
+| Revisar documentos de **caso de uso** e **caso de uso expandido** | Rangel, Tallys, Luis, Heitor | Verificar consistência entre os fluxos principais e alternativos |
+| Revisão do **Figma** | Heitor | Ajustar alinhamento visual e cores de acordo com o padrão do grupo |
+| Frontend — **Navbar** | Em decisão | Avaliar se será componente fixo ou dinâmico |
+| Frontend — **Footer** | Em decisão | Padrão minimalista ou informativo? |
+| Frontend — **Tela de Login** | Em decisão | Aguardando definição do fluxo de autenticação |
+| Criar **Documento de Relacionamento** | Tallys | Será baseado no diagrama de classes e MER atualizados |
 
 ---
 
