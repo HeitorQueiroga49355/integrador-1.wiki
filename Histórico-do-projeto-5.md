@@ -1,6 +1,6 @@
 # Projeto Integrador I — Registro de Progresso
 
-**Data:** 01/12/2025  
+**Data:** 24/12/2025  
 **Repositório:** [github.com/HeitorQueiroga49355/integrador-1](https://github.com/HeitorQueiroga49355/integrador-1)  
 **Project Board:** [Organização de Issues](https://github.com/users/HeitorQueiroga49355/projects/1)
 
@@ -75,4 +75,4 @@
 
 | Data | Alterações | Responsável |
 |------|-------------|--------------|
-| 01/11/2025 | Andamento e atribuição das tanks  | Luis Felipe |
+| 24/11/2025 | Andamento e atribuição das tanks  | Luis Felipe |
