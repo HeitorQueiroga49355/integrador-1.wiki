@@ -1,18 +1,18 @@
 # ProjetoFlow - Documentação Completa
 
 ## Índice
-1. [[Visão Geral](https://claude.ai/chat/f8b9860e-f953-4bf7-a3ac-9f31a08ae0e8#vis%C3%A3o-geral)](#visão-geral)
-2. [[Atores do Sistema](https://claude.ai/chat/f8b9860e-f953-4bf7-a3ac-9f31a08ae0e8#atores-do-sistema)](#atores-do-sistema)
-3. [[Diagrama de Casos de Uso](https://claude.ai/chat/f8b9860e-f953-4bf7-a3ac-9f31a08ae0e8#diagrama-de-casos-de-uso)](#diagrama-de-casos-de-uso)
-4. [[Modelo de Dados](https://claude.ai/chat/f8b9860e-f953-4bf7-a3ac-9f31a08ae0e8#modelo-de-dados)](#modelo-de-dados)
-5. [[Casos de Uso Detalhados](https://claude.ai/chat/f8b9860e-f953-4bf7-a3ac-9f31a08ae0e8#casos-de-uso-detalhados)](#casos-de-uso-detalhados)
-   - [[UC01 - Realizar Cadastro](https://claude.ai/chat/f8b9860e-f953-4bf7-a3ac-9f31a08ae0e8#uc01---realizar-cadastro)](#uc01---realizar-cadastro)
-   - [[UC02 - Fazer Login](https://claude.ai/chat/f8b9860e-f953-4bf7-a3ac-9f31a08ae0e8#uc02---fazer-login)](#uc02---fazer-login)
-   - [[UC03 - Lançar Edital](https://claude.ai/chat/f8b9860e-f953-4bf7-a3ac-9f31a08ae0e8#uc03---lan%C3%A7ar-edital)](#uc03---lançar-edital)
-   - [[UC04 - Submeter Projeto](https://claude.ai/chat/f8b9860e-f953-4bf7-a3ac-9f31a08ae0e8#uc04---submeter-projeto)](#uc04---submeter-projeto)
-   - [[UC05 - Avaliar Submissões](https://claude.ai/chat/f8b9860e-f953-4bf7-a3ac-9f31a08ae0e8#uc05---avaliar-submiss%C3%B5es)](#uc05---avaliar-submissões)
-6. [[Diagramas de Sequência](https://claude.ai/chat/f8b9860e-f953-4bf7-a3ac-9f31a08ae0e8#diagramas-de-sequ%C3%AAncia)](#diagramas-de-sequência)
-7. [[Requisitos](https://claude.ai/chat/f8b9860e-f953-4bf7-a3ac-9f31a08ae0e8#requisitos)](#requisitos)
+1. [[Visão Geral]]
+2. [[Atores do Sistema]]
+3. [[Diagrama de Casos de Uso]]
+4. [[Modelo de Dados]]
+5. [[Casos de Uso Detalhados]]
+   - [[UC01 - Realizar Cadastro]]
+   - [[UC02 - Fazer Login]]
+   - [[UC03 - Lançar Edital]]
+   - [[UC04 - Submeter Projeto]]
+   - [[UC05 - Avaliar Submissões]]
+6. [[Diagramas de Sequência]]
+7. [[Requisitos]]
 
 ---
 
