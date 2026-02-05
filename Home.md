@@ -280,7 +280,7 @@ RF001, RF011, RNF010
 - Interface deve ser responsiva (RNF013)
 
 ### Diagrama de Sequência
-![Realizar Cadastro](./realiza-cadastro_1_.png)
+![Realizar Cadastro](https://github.com/user-attachments/assets/16c34fd9-a87d-4d4e-8781-633ccc6b51b6)
 
 ---
 
