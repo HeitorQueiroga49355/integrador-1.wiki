@@ -106,10 +106,10 @@ Este documento abrange todos os casos de uso identificados no sistema, detalhand
 ## Modelo de Dados
 
 ### Diagrama de Classes
-![Diagrama de Classes](./diagrma_classes.png)
+![Diagrama de Classes](https://github.com/user-attachments/assets/0cc8b807-db17-4e34-a00b-42a3853f0d7b)
 
 ### Modelo Lógico
-![Modelo Lógico](./logic-model.png)
+![Modelo Lógico](https://github.com/user-attachments/assets/950ad593-7502-4c7f-9c5f-ee7a45b395ab)
 
 ### Principais Entidades:
 
@@ -493,7 +493,7 @@ RF003, RF012, RNF009
 - Interface deve permitir visualização prévia do edital antes da publicação
 
 ### Diagrama de Sequência
-![Cadastrar Instituição](./cadastra-inst_1_.png)
+![Cadastrar Instituição](https://github.com/user-attachments/assets/105ef5cf-ef86-4da4-b831-860a4ce59cce)
 
 ---
 
@@ -685,7 +685,7 @@ RF003, RF004, RF005, RF012, RNF002
   - Sistema oferece opção de reenviar confirmação
 
 ### Diagrama de Sequência
-![Submeter Projeto](./submeter-projeto_1_.png)
+![Submeter Projeto](https://github.com/user-attachments/assets/aef69a96-d3ca-4c60-ae5b-fb797a0a977f)
 
 ---
 
@@ -853,15 +853,15 @@ RF006, RF007, RF012, RF014
   - Caso de uso é interrompido
 
 ### Diagramas de Sequência
-![Avaliar e Atribuir Notas](./avalia-atribui-notas_1_.png)
-![Cadastrar Avaliador](./cadastra-avaliador_1_.png)
+![Avaliar e Atribuir Notas](https://github.com/user-attachments/assets/59ab99ca-5a67-4e2b-bbeb-77c9ff5bed35)
+![Cadastrar Avaliador](https://github.com/user-attachments/assets/4bd060d7-1a1a-4525-8652-7cd2f8ec2479)
 
 ---
 
 ## Diagramas de Sequência
 
 ### 1. Verificar Status das Submissões
-![Verificar Status](./verifica-status-submissoes_1_.png)
+![Verificar Status](https://github.com/user-attachments/assets/a7a53ce0-ca4d-4df0-9fa9-0a7ad5f6fe68)
 
 **Fluxo**:
 1. Pesquisador acessa dashboard de projetos
