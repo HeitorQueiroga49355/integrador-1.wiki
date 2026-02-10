@@ -106,7 +106,7 @@ Este documento abrange todos os casos de uso identificados no sistema, detalhand
 ## Modelo de Dados
 
 ### Diagrama de Classes
-![Diagrama de Classes](https://github.com/user-attachments/assets/0cc8b807-db17-4e34-a00b-42a3853f0d7b)
+![Diagrama de Classes](https://github.com/HeitorQueiroga49355/integrador-1/blob/main/docs/diagramaClasses.png)
 
 ### Modelo Lógico
 ![Modelo Lógico](https://github.com/user-attachments/assets/950ad593-7502-4c7f-9c5f-ee7a45b395ab)
